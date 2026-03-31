@@ -1,0 +1,5 @@
+{
+  "name": "Mini Metaverse: Real-to-Virtual Mapping",
+  "description": "A mixed reality experience mapping real-world face detection to a 3D virtual environment using WebSockets.",
+  "requestFramePermissions": ["camera"]
+}
